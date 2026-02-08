@@ -17,6 +17,8 @@ def  main(input1, input2, output):
 
     df_cleaned.to_csv(output,index= False)
 
+    print(df_cleaned.shape)
+
 if __name__ == "__main__":
     if len(sys.argv) != 4:
         print("Usage: python3 clean.py input1 input2 output")
